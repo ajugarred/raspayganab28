@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="logo.png">
 <style>
   /* ============================================================
      PARA PERSONALIZAR (Gonza, leé esto primero):
@@ -72,6 +73,14 @@
     z-index:1;
     text-align:center;
     max-width: 560px;
+  }
+
+  .site-logo{
+    display:block;
+    width: min(280px, 72vw);
+    height:auto;
+    margin: 0 auto 18px;
+    filter: drop-shadow(0 8px 18px rgba(0,0,0,0.45));
   }
 
   .eyebrow{
@@ -358,6 +367,7 @@
 <div class="wrap">
 
   <header>
+    <img class="site-logo" src="logo.png" alt="Banca 28 Bet">
     <span class="eyebrow">🪙 Raspá y Ganá</span>
     <h1>Rascá la tarjeta,<br><em>descubrí tu premio</em></h1>
     <p class="subtitle">Para poder jugar deberás ingresar tu nombre de usuario, luego pasar el dedo (o el mouse) sobre el cartón dorado. Cuando destapes la mitad, el premio se revela solo.</p>
